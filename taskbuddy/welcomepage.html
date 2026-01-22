@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskBuddy</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(180deg, #0d1630, #111b3f);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 650px;
+            padding: 40px;
+        }
+
+        .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .brand {
+            letter-spacing: 2px;
+        }
+
+        .check {
+            display: inline-block;
+            transform: translateY(-6px);
+        }
+
+        .subtitle {
+            font-size: 14px;
+            opacity: 0.85;
+            margin-bottom: 45px;
+            line-height: 1.6;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background-color: #18c3d6;
+            border: none;
+            padding: 14px 36px;
+            border-radius: 12px;
+            font-size: 18px;
+            color: #fff;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            background-color: #14a9bb;
+        }
+
+        /* LIGHT MODE */
+        body.light {
+            background: linear-gradient(180deg, #f5f7ff, #e8ebff);
+            color: #111;
+        }
+
+        body.light .btn {
+            background-color: #4da3ff;
+            color: #fff;
+        }
+
+        body.light .btn:hover {
+            background-color: #3488e8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Logo -->
+        <div class="logo">Ü</div>
+
+        <!-- Title -->
+        <h1>
+            WELCOME TO
+            <span class="brand">TASKB<span class="check">✓</span>DDY</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="subtitle">
+            Manage task, track goals, and stay motivated – all in one place.
+            Choose your theme and get started
+        </p>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <button class="btn">Login</button>
+            <button class="btn">Signup</button>
+            <button class="btn" id="themeToggle">Lightmode</button>
+        </div>
+    </div>
+
+    <script>
+        const toggleBtn = document.getElementById("themeToggle");
+
+        toggleBtn.addEventListener("click", () => {
+            document.body.classList.toggle("light");
+
+            if (document.body.classList.contains("light")) {
+                toggleBtn.textContent = "Darkmode";
+            } else {
+                toggleBtn.textContent = "Lightmode";
+            }
+        });
+    </script>
+</body>
+</html>

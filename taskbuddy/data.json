@@ -1,0 +1,11 @@
+{
+    "tasks": [
+        {
+            "name": "Finish Project",
+            "priority": "High",
+            "done": false
+        }
+    ],
+    "xp": 0,
+    "level": 0
+}
